@@ -1,0 +1,8 @@
+:where([data-vws-theme]) .vws-sr-only { @apply sr-only; }
+:where([data-vws-theme]) :is(.vws-button, .vws-input, .vws-link, .vws-checkbox):focus-visible {
+  outline: 2px solid var(--vws-focus, #2563eb);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  :where([data-vws-theme]) :is(.vws-button, .vws-input, .vws-link) { transition: none; }
+}

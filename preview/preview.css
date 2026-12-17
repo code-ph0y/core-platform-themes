@@ -1,0 +1,13 @@
+/* Showcase-only layout, not part of the theme API. */
+.preview-header { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; padding:1rem clamp(1rem,4vw,3rem); background:var(--vws-surface); border-bottom:1px solid var(--vws-border); }
+.preview-brand { display:flex; align-items:center; gap:.75rem; }
+.preview-brand strong { display:block; font-size:1.25rem; letter-spacing:-.05em; }
+.preview-brand small { display:block; color:var(--vws-text-muted); font-size:.75rem; }
+.preview-mark { display:grid; place-items:center; width:2.5rem; height:2.5rem; border-radius:.6rem; background:var(--vws-primary); color:var(--vws-on-primary); font-size:1.5rem; font-weight:800; }
+.preview-main { max-width:64rem; padding:2rem clamp(1rem,4vw,2rem) 4rem; margin:auto; }
+.preview-select { width:auto; }
+.preview-search { width:min(100%, 16rem); }
+.preview-eyebrow { font-size:.8rem; margin:0 0 .5rem; }
+.preview-intro { margin:.5rem 0 0; }
+.preview-stat { font-size:2rem; font-weight:650; letter-spacing:-.035em; margin:.25rem 0 0; }
+.preview-h2 { font-size:1rem; }

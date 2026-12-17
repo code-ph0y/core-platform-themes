@@ -1,0 +1,7 @@
+/* Shared behavioural layout; deliberately independent of theme colours. */
+:where([data-vws-theme]) .vws-stack { @apply flex flex-col; gap: var(--vws-space-md, 1rem); }
+:where([data-vws-theme]) .vws-row { @apply flex flex-wrap items-center; gap: var(--vws-space-md, 1rem); }
+:where([data-vws-theme]) .vws-grid { @apply grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--vws-space-md, 1rem); }
+:where([data-vws-theme]) .vws-spacer { @apply flex-1; }
+:where([data-vws-theme]) .vws-table-scroll { @apply overflow-x-auto; }
+:where([data-vws-theme]) [hidden] { display: none !important; }

@@ -1,0 +1,12 @@
+/* Tailwind is a build-time tool; no global reset or automatic utility scanning. */
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@import "../../foundation/layout.css";
+@import "../../foundation/accessibility.css";
+@import "./tokens.css";
+@import "./components/surfaces.css";
+@import "./components/inputs.css";
+@import "./components/buttons.css";
+@import "./components/tables.css";
+@import "./components/feedback.css";

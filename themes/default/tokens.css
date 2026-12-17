@@ -1,0 +1,54 @@
+/* Semantic variables are public theme API; no Angular-specific tokens. */
+[data-vws-theme="default"] {
+  color-scheme: light;
+  --vws-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --vws-background: #f4f6fa;
+  --vws-surface: #ffffff;
+  --vws-surface-muted: #eef2f7;
+  --vws-text: #172033;
+  --vws-text-muted: #506078;
+  --vws-border: #d8e0ea;
+  --vws-control-border: #8794a8;
+  --vws-primary: #2457c5;
+  --vws-primary-hover: #1947aa;
+  --vws-on-primary: #ffffff;
+  --vws-danger: #b42318;
+  --vws-on-danger: #ffffff;
+  --vws-danger-hover: #912018;
+  --vws-success: #166534;
+  --vws-success-surface: #dcfce7;
+  --vws-focus: #2457c5;
+  --vws-space-xs: .25rem;
+  --vws-space-sm: .5rem;
+  --vws-space-md: 1rem;
+  --vws-space-lg: 1.5rem;
+  --vws-radius: .5rem;
+  --vws-radius-card: .75rem;
+  --vws-shadow: 0 1px 3px rgb(15 23 42 / .07);
+  --vws-control-height: 2.75rem;
+}
+[data-vws-theme="default"][data-vws-mode="dark"] {
+  color-scheme: dark;
+  --vws-background: #121722;
+  --vws-surface: #1d2635;
+  --vws-surface-muted: #293447;
+  --vws-text: #f0f4fa;
+  --vws-text-muted: #b0bfd2;
+  --vws-border: #38465c;
+  --vws-control-border: #879ab5;
+  --vws-primary: #93b8ff;
+  --vws-primary-hover: #b4ceff;
+  --vws-on-primary: #10234a;
+  --vws-danger: #fda4af;
+  --vws-on-danger: #450a0a;
+  --vws-danger-hover: #fecdd3;
+  --vws-success: #bbf7d0;
+  --vws-success-surface: #17452b;
+  --vws-focus: #93b8ff;
+  --vws-shadow: 0 1px 3px rgb(0 0 0 / .22);
+}
+[data-vws-theme="default"][data-vws-density="compact"] {
+  --vws-space-md: .75rem;
+  --vws-space-lg: 1rem;
+  --vws-control-height: 2.25rem;
+}

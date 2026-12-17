@@ -1,0 +1,14 @@
+:where([data-vws-theme="default"]) .vws-table {
+  @apply w-full border-collapse;
+  text-align: start;
+  color: var(--vws-text);
+  font-size: .875rem;
+}
+:where([data-vws-theme="default"]) .vws-table :is(th, td) {
+  padding: var(--vws-space-md);
+  border-bottom: 1px solid var(--vws-border);
+  text-align: start;
+}
+:where([data-vws-theme="default"]) .vws-table thead th { background: var(--vws-surface-muted); color: var(--vws-text-muted); font-weight: 650; }
+:where([data-vws-theme="default"]) .vws-table tbody tr:last-child td { border-bottom: 0; }
+:where([data-vws-theme="default"]) .vws-table tbody tr:hover { background: var(--vws-surface-muted); }

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-vws-theme="default" data-vws-mode="light" data-vws-density="comfortable">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VariableWorks · Theme preview</title>
+  <link rel="stylesheet" href="../dist/default/theme.css">
+  <link rel="stylesheet" href="preview.css">
+  <script src="preview.js" defer></script>
+</head>
+<body class="vws-page">
+  <header class="preview-header">
+    <div class="preview-brand"><span class="preview-mark" aria-hidden="true">V</span><div><strong>variableworks</strong><small>Core Platform / UI foundation</small></div></div>
+    <div class="vws-row">
+      <label class="vws-label" for="mode">Mode</label>
+      <select class="vws-input preview-select" id="mode"><option value="light">Light</option><option value="dark">Dark</option></select>
+      <label class="vws-label" for="density">Density</label>
+      <select class="vws-input preview-select" id="density"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select>
+    </div>
+  </header>
+  <main class="preview-main vws-stack">
+    <div class="vws-row">
+      <div><p class="vws-muted preview-eyebrow">Administration / Roles</p><h1 class="vws-heading">Roles</h1><p class="vws-muted preview-intro">Theme preview with example data. No API connection.</p></div>
+      <div class="vws-spacer"></div>
+      <button class="vws-button vws-button-primary" type="button" id="create">+ Create role</button>
+    </div>
+    <div class="vws-grid">
+      <article class="vws-card"><div class="vws-card-body"><span class="vws-muted">Example roles</span><div class="preview-stat" id="role-count">3</div></div></article>
+      <article class="vws-card"><div class="vws-card-body"><span class="vws-muted">Theme contract</span><div class="preview-stat">v1</div></div></article>
+    </div>
+    <section class="vws-card" aria-labelledby="roles-title">
+      <div class="vws-card-header vws-row"><h2 id="roles-title" class="vws-heading preview-h2">All roles</h2><span class="vws-spacer"></span><label for="search" class="vws-sr-only">Search roles</label><input class="vws-input preview-search" id="search" type="search" placeholder="Search roles"></div>
+      <div class="vws-table-scroll"><table class="vws-table">
+        <thead><tr><th scope="col">Name</th><th scope="col">Label</th><th scope="col">Status</th><th scope="col">Actions</th></tr></thead>
+        <tbody id="roles"><tr><td>administrator</td><td>Administrator</td><td><span class="vws-badge vws-badge-success">Active</span></td><td><button class="vws-button" type="button" data-edit>Edit</button></td></tr>
+        <tr><td>manager</td><td>Manager</td><td><span class="vws-badge vws-badge-success">Active</span></td><td><button class="vws-button" type="button" data-edit>Edit</button></td></tr>
+        <tr><td>viewer</td><td>Viewer</td><td><span class="vws-badge">Example</span></td><td><button class="vws-button" type="button" data-edit>Edit</button></td></tr></tbody>
+      </table></div>
+      <div class="vws-card-footer vws-muted" id="results" role="status">3 roles</div>
+    </section>
+    <section class="vws-card" aria-labelledby="form-title">
+      <div class="vws-card-header"><h2 id="form-title" class="vws-heading preview-h2">Create role</h2></div>
+      <form id="role-form">
+        <div class="vws-card-body vws-stack">
+          <div class="vws-grid"><div class="vws-field"><label for="name" class="vws-label">Role name</label><input id="name" class="vws-input" required pattern="[a-z][a-z0-9_\-]*" placeholder="e.g. project-manager" aria-describedby="name-help"><p id="name-help" class="vws-help">Lowercase letters, digits, hyphens and underscores.</p></div>
+          <div class="vws-field"><label for="label" class="vws-label">Display label</label><input id="label" class="vws-input" required placeholder="Project manager"></div></div>
+          <div class="vws-field"><label class="vws-label" for="description">Description</label><textarea id="description" class="vws-input" placeholder="Describe the role"></textarea></div>
+          <div class="vws-row"><input class="vws-checkbox" id="permission" type="checkbox"><label for="permission">View roles</label></div>
+          <p class="vws-help" id="form-feedback" role="status">Demo only — changes are kept in this preview until reload.</p>
+        </div>
+        <div class="vws-card-footer vws-row"><span class="vws-spacer"></span><button class="vws-button" type="reset">Cancel</button><button class="vws-button vws-button-primary" type="submit">Save role</button></div>
+      </form>
+    </section>
+    <section class="vws-card"><div class="vws-card-header">Component states</div><div class="vws-card-body vws-stack">
+      <div class="vws-row"><button type="button" class="vws-button" disabled>Disabled</button><button type="button" class="vws-button vws-button-danger" disabled>Destructive (disabled)</button></div>
+      <div class="vws-grid"><div class="vws-field"><label class="vws-label" for="invalid">Invalid input example</label><input id="invalid" class="vws-input" aria-invalid="true" aria-describedby="error" value="Invalid Name"><p id="error" class="vws-error">Use lowercase letters.</p></div><div class="vws-field"><label class="vws-label" for="readonly">Read-only input</label><input id="readonly" class="vws-input" value="Read only" readonly></div></div>
+    </div></section>
+  </main>
+</body>
+</html>

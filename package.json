@@ -1,0 +1,17 @@
+{
+  "name": "core-platform-themes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VariableWorks theme foundation for Core Platform",
+  "type": "module",
+  "scripts": {
+    "build": "tailwindcss -i ./themes/default/theme.css -o ./dist/default/theme.css --minify && node scripts/package-theme.mjs",
+    "watch": "tailwindcss -i ./themes/default/theme.css -o ./dist/default/theme.css --watch",
+    "test": "node --test tests/foundation.test.mjs",
+    "test:build": "node --test tests/build.test.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.1.18",
+    "tailwindcss": "4.1.18"
+  }
+}

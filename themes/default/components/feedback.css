@@ -1,0 +1,10 @@
+:where([data-vws-theme="default"]) .vws-badge {
+  @apply inline-flex items-center;
+  border-radius: 999px;
+  padding: .2rem .6rem;
+  font-size: .75rem;
+  font-weight: 600;
+  color: var(--vws-text);
+  background: var(--vws-surface-muted);
+}
+:where([data-vws-theme="default"]) .vws-badge-success { color: var(--vws-success); background: var(--vws-success-surface); }

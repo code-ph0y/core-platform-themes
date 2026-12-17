@@ -1,0 +1,21 @@
+:where([data-vws-theme="default"]) .vws-field { @apply flex flex-col; gap: var(--vws-space-sm); min-width: 0; }
+:where([data-vws-theme="default"]) .vws-label { font-size: .875rem; font-weight: 600; }
+:where([data-vws-theme="default"]) .vws-input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: var(--vws-control-height);
+  padding: var(--vws-space-sm) var(--vws-space-md);
+  color: var(--vws-text);
+  background: var(--vws-surface);
+  border: 1px solid var(--vws-control-border);
+  border-radius: var(--vws-radius);
+  font: inherit;
+}
+:where([data-vws-theme="default"]) textarea.vws-input { min-height: 6rem; resize: vertical; }
+:where([data-vws-theme="default"]) .vws-input::placeholder { color: var(--vws-text-muted); opacity: 1; }
+:where([data-vws-theme="default"]) :is(input.vws-input[readonly], textarea.vws-input[readonly]) { background: var(--vws-surface-muted); }
+:where([data-vws-theme="default"]) .vws-input:disabled { background: var(--vws-surface-muted); cursor: not-allowed; opacity: .8; }
+:where([data-vws-theme="default"]) .vws-input[aria-invalid="true"] { border-color: var(--vws-danger); }
+:where([data-vws-theme="default"]) .vws-help { font-size: .875rem; color: var(--vws-text-muted); margin: 0; }
+:where([data-vws-theme="default"]) .vws-error { font-size: .875rem; color: var(--vws-danger); margin: 0; }
+:where([data-vws-theme="default"]) .vws-checkbox { accent-color: var(--vws-primary); inline-size: 1.125rem; block-size: 1.125rem; }

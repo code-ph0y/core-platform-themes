@@ -1,0 +1,20 @@
+:where([data-vws-theme="default"]) .vws-button {
+  @apply inline-flex items-center justify-center gap-2;
+  box-sizing: border-box;
+  min-height: var(--vws-control-height);
+  padding: var(--vws-space-sm) var(--vws-space-md);
+  border: 1px solid var(--vws-control-border);
+  border-radius: var(--vws-radius);
+  color: var(--vws-text);
+  background: var(--vws-surface);
+  font: 600 .875rem/1.25 var(--vws-font);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 120ms, border-color 120ms;
+}
+:where([data-vws-theme="default"]) .vws-button:hover:not(:disabled) { background: var(--vws-surface-muted); }
+:where([data-vws-theme="default"]) .vws-button-primary { color: var(--vws-on-primary); background: var(--vws-primary); border-color: var(--vws-primary); }
+:where([data-vws-theme="default"]) .vws-button-primary:hover:not(:disabled) { background: var(--vws-primary-hover); border-color: var(--vws-primary-hover); }
+:where([data-vws-theme="default"]) .vws-button-danger { color: var(--vws-on-danger); background: var(--vws-danger); border-color: var(--vws-danger); }
+:where([data-vws-theme="default"]) .vws-button-danger:hover:not(:disabled) { background: var(--vws-danger-hover); border-color: var(--vws-danger-hover); }
+:where([data-vws-theme="default"]) .vws-button:disabled { opacity: .55; cursor: not-allowed; }

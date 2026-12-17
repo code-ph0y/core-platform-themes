@@ -1,0 +1,29 @@
+:where([data-vws-theme="default"]) .vws-page {
+  @apply min-h-screen;
+  box-sizing: border-box;
+  margin: 0;
+  background: var(--vws-background);
+  color: var(--vws-text);
+  font: 400 1rem/1.5 var(--vws-font);
+}
+:where([data-vws-theme="default"]) .vws-card {
+  background: var(--vws-surface);
+  color: var(--vws-text);
+  border: 1px solid var(--vws-border);
+  border-radius: var(--vws-radius-card);
+  box-shadow: var(--vws-shadow);
+  min-width: 0;
+}
+:where([data-vws-theme="default"]) .vws-card-header {
+  border-bottom: 1px solid var(--vws-border);
+  padding: var(--vws-space-md) var(--vws-space-lg);
+  font-weight: 650;
+}
+:where([data-vws-theme="default"]) .vws-card-body { padding: var(--vws-space-lg); }
+:where([data-vws-theme="default"]) .vws-card-footer {
+  border-top: 1px solid var(--vws-border);
+  padding: var(--vws-space-md) var(--vws-space-lg);
+}
+:where([data-vws-theme="default"]) .vws-muted { color: var(--vws-text-muted); }
+:where([data-vws-theme="default"]) .vws-heading { margin: 0; line-height: 1.25; font-weight: 650; }
+:where([data-vws-theme="default"]) .vws-link { color: var(--vws-primary); text-decoration: underline; text-underline-offset: 2px; }
