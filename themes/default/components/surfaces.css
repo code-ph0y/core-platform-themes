@@ -27,3 +27,33 @@
 :where([data-vws-theme="default"]) .vws-muted { color: var(--vws-text-muted); }
 :where([data-vws-theme="default"]) .vws-heading { margin: 0; line-height: 1.25; font-weight: 650; }
 :where([data-vws-theme="default"]) .vws-link { color: var(--vws-primary); text-decoration: underline; text-underline-offset: 2px; }
+
+/* Cards can stretch to fill a single layout cell without affecting stacks. */
+:where([data-vws-theme="default"]) .vws-card { display: flex; flex-direction: column; }
+:where([data-vws-theme="default"]) .vws-card-body { display: flex; flex-direction: column; flex: 1; gap: var(--vws-space-md); min-width: 0; }
+:where([data-vws-theme="default"]) .vws-layout-column > :is(.vws-container-card, .vws-container-dashboard-info):only-child {
+  display: flex; min-width: 0; height: 100%;
+}
+:where([data-vws-theme="default"]) .vws-layout-column > :is(.vws-container-card, .vws-container-dashboard-info):only-child > .vws-card {
+  flex: 1;
+}
+:where([data-vws-theme="default"]) .vws-container-dashboard-info { display: block; min-width: 0; }
+:where([data-vws-theme="default"]) .vws-dashboard-info-heading {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--vws-space-sm);
+}
+:where([data-vws-theme="default"]) .vws-dashboard-info-title {
+  color: var(--vws-text-muted); font-size: 1rem; overflow-wrap: anywhere;
+}
+:where([data-vws-theme="default"]) .vws-dashboard-info-icon {
+  display: grid; place-items: center; flex: 0 0 2.5rem; width: 2.5rem; height: 2.5rem;
+  background: var(--vws-surface-muted); color: var(--vws-primary); border-radius: var(--vws-radius);
+}
+:where([data-vws-theme="default"]) .vws-dashboard-info-value {
+  font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; font-weight: 650; margin: 0; overflow-wrap: anywhere;
+}
+:where([data-vws-theme="default"]) .vws-dashboard-info-actions { margin-top: auto; display: flex; justify-content: flex-start; }
+
+/* A final navigation button in a card aligns with adjacent card actions. */
+:where([data-vws-theme="default"]) .vws-card-body > .vws-container-node:last-child:has(.vws-node-display-url .vws-button) {
+  margin-block-start: auto;
+}

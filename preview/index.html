@@ -28,6 +28,55 @@
       <article class="vws-card"><div class="vws-card-body"><span class="vws-muted">Example roles</span><div class="preview-stat" id="role-count">3</div></div></article>
       <article class="vws-card"><div class="vws-card-body"><span class="vws-muted">Theme contract</span><div class="preview-stat">v1</div></div></article>
     </div>
+    <section class="vws-stack" aria-labelledby="dashboard-title">
+      <h2 id="dashboard-title" class="vws-heading preview-h2">Dashboard information</h2>
+      <div class="vws-layout-row">
+        <container-col class="vws-layout-column" style="--vws-span-md: 6">
+          <container-dashboard-info class="vws-container-dashboard-info">
+            <article class="vws-card vws-dashboard-info">
+              <div class="vws-card-body vws-dashboard-info-body">
+                <div class="vws-dashboard-info-heading"><h3 class="vws-heading vws-dashboard-info-title">Active roles</h3><span class="vws-dashboard-info-icon" aria-hidden="true">✓</span></div>
+                <p class="vws-dashboard-info-value">3</p>
+              </div>
+            </article>
+          </container-dashboard-info>
+        </container-col>
+        <container-col class="vws-layout-column" style="--vws-span-md: 6">
+          <container-dashboard-info class="vws-container-dashboard-info">
+            <article class="vws-card vws-dashboard-info">
+              <div class="vws-card-body vws-dashboard-info-body">
+                <div class="vws-dashboard-info-heading"><h3 class="vws-heading vws-dashboard-info-title">Pending requests</h3></div>
+                <p class="vws-dashboard-info-value">0</p>
+              </div>
+            </article>
+          </container-dashboard-info>
+        </container-col>
+      </div>
+    </section>
+    <section class="vws-stack" aria-labelledby="layout-title">
+      <h2 id="layout-title" class="vws-heading preview-h2">Responsive layout</h2>
+      <container-grid class="vws-layout-grid">
+        <container-row class="vws-layout-row">
+          <container-col class="vws-layout-column" style="--vws-span-md: 8">
+            <article class="vws-card"><div class="vws-card-body">Eight columns from medium</div></article>
+          </container-col>
+          <container-col class="vws-layout-column" style="--vws-span-md: 4">
+            <article class="vws-card"><div class="vws-card-body">Four columns from medium</div></article>
+          </container-col>
+        </container-row>
+        <container-row class="vws-layout-row">
+          <container-col class="vws-layout-column" style="--vws-span-sm: 6; --vws-span-lg: 4">
+            <article class="vws-card"><div class="vws-card-body">Responsive card A</div></article>
+          </container-col>
+          <container-col class="vws-layout-column" style="--vws-span-sm: 6; --vws-span-lg: 4">
+            <article class="vws-card"><div class="vws-card-body">Responsive card B</div></article>
+          </container-col>
+          <container-col class="vws-layout-column" style="--vws-span-sm: 6; --vws-span-lg: 4">
+            <article class="vws-card"><div class="vws-card-body">Responsive card C</div></article>
+          </container-col>
+        </container-row>
+      </container-grid>
+    </section>
     <section class="vws-card" aria-labelledby="roles-title">
       <div class="vws-card-header vws-row"><h2 id="roles-title" class="vws-heading preview-h2">All roles</h2><span class="vws-spacer"></span><label for="search" class="vws-sr-only">Search roles</label><input class="vws-input preview-search" id="search" type="search" placeholder="Search roles"></div>
       <div class="vws-table-scroll"><table class="vws-table">

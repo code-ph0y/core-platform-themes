@@ -1,0 +1,76 @@
+/* Semantic plugin styles replacing the former frontend-local plugin stylesheet. */
+:where([data-vws-theme="default"]) .vws-form { display: grid; min-width: 0; gap: var(--vws-space-md); }
+:where([data-vws-theme="default"]) .vws-group-list-header,
+:where([data-vws-theme="default"]) .vws-group-list-actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--vws-space-sm); }
+:where([data-vws-theme="default"]) .vws-group-list-items { display: grid; gap: var(--vws-space-sm); margin-block: var(--vws-space-sm); }
+:where([data-vws-theme="default"]) .vws-group-list-item { border: 1px solid var(--vws-border); border-radius: var(--vws-radius); padding: var(--vws-space-md); background: var(--vws-surface); }
+:where([data-vws-theme="default"]) .vws-group-list-state { padding-block: var(--vws-space-sm); }
+:where([data-vws-theme="default"]) .vws-group-list-actions { justify-content: flex-end; margin-top: var(--vws-space-sm); }
+:where([data-vws-theme="default"]) .vws-avatar { display: inline-grid; place-items: center; overflow: hidden; background: var(--vws-surface-muted); border: 1px solid var(--vws-border); }
+:where([data-vws-theme="default"]) .vws-avatar-circle { border-radius: 50%; }
+:where([data-vws-theme="default"]) .vws-avatar-square { border-radius: var(--vws-radius); }
+:where([data-vws-theme="default"]) .vws-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+:where([data-vws-theme="default"]) .vws-image { max-width: 100%; }
+:where([data-vws-theme="default"]) .vws-code-editor { font-family: monospace; border: 1px solid var(--vws-border); border-radius: var(--vws-radius); min-width: 0; overflow: auto; }
+:where([data-vws-theme="default"]) .vws-divider-label { display: flex; align-items: center; gap: var(--vws-space-sm); font-weight: 650; }
+:where([data-vws-theme="default"]) .vws-divider-label::before,
+:where([data-vws-theme="default"]) .vws-divider-label::after { content: ""; flex: 1; height: 1px; background: var(--vws-border); }
+:where([data-vws-theme="default"]) .vws-divider-label.left::before,
+:where([data-vws-theme="default"]) .vws-divider-label.right::after { display: none; }
+:where([data-vws-theme="default"]) .vws-divider-line { border: 0; border-top: 1px solid var(--vws-border); }
+:where([data-vws-theme="default"]) .vws-map { width: 100%; height: var(--vws-map-height, 300px); border: 1px solid var(--vws-border); border-radius: var(--vws-radius); }
+:where([data-vws-theme="default"]) .vws-rating { display: flex; align-items: center; gap: .25rem; }
+:where([data-vws-theme="default"]) .vws-rating-star { color: var(--vws-text-muted); }
+:where([data-vws-theme="default"]) :is(.vws-rating-filled, .vws-rating-half) { color: #b7791f; }
+:where([data-vws-theme="default"]) .vws-rating-value { color: var(--vws-text-muted); }
+:where([data-vws-theme="default"]) .vws-tags { display: flex; flex-wrap: wrap; gap: var(--vws-space-xs); }
+:where([data-vws-theme="default"]) .vws-tag { background: var(--vws-surface-muted); color: var(--vws-text); padding: .3em .6em; border-radius: var(--vws-radius); white-space: nowrap; }
+:where([data-vws-theme="default"]) .vws-autocomplete { position: relative; }
+:where([data-vws-theme="default"]) .vws-option-list { list-style: none; margin: 0; padding: var(--vws-space-xs); background: var(--vws-surface); border: 1px solid var(--vws-border); border-radius: var(--vws-radius); overflow-y: auto; }
+:where([data-vws-theme="default"]) .vws-option { padding: var(--vws-space-sm); }
+:where([data-vws-theme="default"]) .vws-option-action { cursor: pointer; }
+:where([data-vws-theme="default"]) .vws-option-action:hover { background: var(--vws-surface-muted); }
+:where([data-vws-theme="default"]) .vws-autocomplete .vws-option-list { position: absolute; top: 100%; inset-inline: 0; z-index: 30; }
+:where([data-vws-theme="default"]) .vws-progress { background: var(--vws-surface-muted); border-radius: var(--vws-radius); height: .5rem; overflow: hidden; }
+:where([data-vws-theme="default"]) .vws-progress-bar { background: var(--vws-primary); height: 100%; }
+:where([data-vws-theme="default"]) .vws-progress-danger { background: var(--vws-danger); }
+:where([data-vws-theme="default"]) .vws-progress-success { background: var(--vws-success); }
+:where([data-vws-theme="default"]) .vws-progress-warning { background: #b7791f; }
+:where([data-vws-theme="default"]) .vws-button-small { min-height: 2rem; padding: .25rem .5rem; font-size: .8rem; }
+:where([data-vws-theme="default"]) .vws-button-block { width: 100%; }
+:where([data-vws-theme="default"]) .vws-alert { padding: var(--vws-space-md); border: 1px solid var(--vws-border); border-radius: var(--vws-radius); }
+:where([data-vws-theme="default"]) .vws-alert-danger { color: var(--vws-danger); border-color: var(--vws-danger); }
+:where([data-vws-theme="default"]) .vws-alert-success { color: var(--vws-success); background: var(--vws-success-surface); }
+:where([data-vws-theme="default"]) .vws-toast-container { position: fixed; inset: auto var(--vws-space-md) var(--vws-space-md) auto; z-index: 1200; display: grid; gap: var(--vws-space-sm); max-width: min(90vw, 25rem); }
+:where([data-vws-theme="default"]) .vws-toast { padding: var(--vws-space-md); background: var(--vws-surface); border: 1px solid var(--vws-border); border-radius: var(--vws-radius); box-shadow: var(--vws-shadow); }
+:where([data-vws-theme="default"]) .vws-toast-danger { color: var(--vws-danger); }
+:where([data-vws-theme="default"]) .vws-toast-success { color: var(--vws-success); }
+/* NgbModal supplies accessible interaction and generated structure, not styles. */
+:where([data-vws-theme="default"]) ngb-modal-backdrop { position: fixed; inset: 0; z-index: 1050; background: rgb(0 0 0 / .5); }
+:where([data-vws-theme="default"]) .vws-modal-window { position: fixed; inset: 0; z-index: 1055; overflow: auto; }
+:where([data-vws-theme="default"]) .vws-modal-window .modal-dialog { width: min(calc(100% - 2rem), 32rem); margin: 1.5rem auto; }
+:where([data-vws-theme="default"]) .vws-modal-window .modal-dialog-centered { min-height: calc(100% - 3rem); display: flex; align-items: center; }
+:where([data-vws-theme="default"]) .vws-modal-window .modal-dialog.modal-sm { max-width: 20rem; }
+:where([data-vws-theme="default"]) .vws-modal-window .modal-dialog.modal-lg { max-width: 48rem; width: calc(100% - 2rem); }
+:where([data-vws-theme="default"]) .vws-modal-window .modal-dialog.modal-xl { max-width: 72rem; width: calc(100% - 2rem); }
+:where([data-vws-theme="default"]) .vws-modal-window .modal-content { width: 100%; background: var(--vws-surface); color: var(--vws-text); border: 1px solid var(--vws-border); border-radius: var(--vws-radius-card); box-shadow: var(--vws-shadow); }
+:where([data-vws-theme="default"]) .vws-modal-window .modal-dialog-scrollable .modal-content { display: flex; flex-direction: column; max-height: calc(100dvh - 3rem); overflow: hidden; }
+:where([data-vws-theme="default"]) .vws-modal-window .modal-dialog-scrollable .vws-modal-body { overflow-y: auto; }
+:where([data-vws-theme="default"]) :is(.vws-modal-header, .vws-modal-footer) { display: flex; align-items: center; justify-content: space-between; gap: var(--vws-space-sm); padding: var(--vws-space-md); }
+:where([data-vws-theme="default"]) .vws-modal-header { border-bottom: 1px solid var(--vws-border); }
+:where([data-vws-theme="default"]) .vws-modal-footer { border-top: 1px solid var(--vws-border); justify-content: flex-end; }
+:where([data-vws-theme="default"]) .vws-modal-body { padding: var(--vws-space-md); }
+:where([data-vws-theme="default"]) .modal-open { overflow: hidden; }
+
+:where([data-vws-theme="default"]) .vws-form-actions {
+  display: flex; justify-content: flex-end; flex-wrap: wrap; gap: var(--vws-space-sm);
+}
+:where([data-vws-theme="default"]) .vws-group-list-title { font-size: 1.125rem; }
+:where([data-vws-theme="default"]) .vws-group-list-items { list-style: none; padding: 0; }
+:where([data-vws-theme="default"]) .vws-group-list-field {
+  display: flex; flex-direction: column; align-items: flex-start; gap: var(--vws-space-xs); overflow-wrap: anywhere;
+}
+:where([data-vws-theme="default"]) .vws-group-list-item pre { margin: 0; max-width: 100%; overflow: auto; }
+:where([data-vws-theme="default"]) .vws-group-list-state {
+  border: 1px dashed var(--vws-border); border-radius: var(--vws-radius); padding: var(--vws-space-md);
+}

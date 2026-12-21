@@ -5,3 +5,54 @@
 :where([data-vws-theme]) .vws-spacer { @apply flex-1; }
 :where([data-vws-theme]) .vws-table-scroll { @apply overflow-x-auto; }
 :where([data-vws-theme]) [hidden] { display: none !important; }
+
+/* Metadata layout hosts. Do not use the auto-fit .vws-grid for explicit columns. */
+:where([data-vws-theme]) .vws-layout-grid {
+  @apply grid w-full min-w-0;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--vws-space-md, 1rem);
+}
+:where([data-vws-theme]) .vws-layout-row {
+  @apply grid w-full min-w-0;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--vws-space-md, 1rem);
+}
+:where([data-vws-theme]) .vws-layout-column {
+  @apply block min-w-0;
+}
+:where([data-vws-theme]) .vws-layout-row > * {
+  /* Reset inherited spans so nested rows start with their own column widths. */
+  --vws-span-base: 12;
+  --vws-span-sm: initial;
+  --vws-span-md: initial;
+  --vws-span-lg: initial;
+  --vws-span-xl: initial;
+  --vws-span-2xl: initial;
+  min-width: 0;
+  grid-column: span var(--vws-span-base);
+}
+@media (min-width: 40rem) {
+  :where([data-vws-theme]) .vws-layout-row > * {
+    grid-column: span var(--vws-span-sm, var(--vws-span-base));
+  }
+}
+@media (min-width: 48rem) {
+  :where([data-vws-theme]) .vws-layout-row > * {
+    grid-column: span var(--vws-span-md, var(--vws-span-sm, var(--vws-span-base)));
+  }
+}
+@media (min-width: 64rem) {
+  :where([data-vws-theme]) .vws-layout-row > * {
+    grid-column: span var(--vws-span-lg, var(--vws-span-md, var(--vws-span-sm, var(--vws-span-base))));
+  }
+}
+@media (min-width: 80rem) {
+  :where([data-vws-theme]) .vws-layout-row > * {
+    grid-column: span var(--vws-span-xl, var(--vws-span-lg, var(--vws-span-md, var(--vws-span-sm, var(--vws-span-base)))));
+  }
+}
+@media (min-width: 96rem) {
+  :where([data-vws-theme]) .vws-layout-row > * {
+    grid-column: span var(--vws-span-2xl, var(--vws-span-xl, var(--vws-span-lg, var(--vws-span-md, var(--vws-span-sm, var(--vws-span-base))))));
+  }
+}

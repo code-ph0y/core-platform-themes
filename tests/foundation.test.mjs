@@ -53,3 +53,16 @@ test('default text and button colour pairs meet WCAG 4.5:1 text contrast target'
     }
   }
 });
+
+test('metadata layouts use host-level grid tracks and reset nested spans', () => {
+  const css = read('foundation/layout.css');
+  assert.match(css, /\.vws-layout-row\s*\{[^}]*repeat\(12, minmax\(0, 1fr\)\)/);
+  assert.match(css, /\.vws-layout-row\s*>\s*\*\s*\{[^}]*--vws-span-base: 12;/);
+  for (const [name, width] of [['sm', 40], ['md', 48], ['lg', 64], ['xl', 80], ['2xl', 96]]) {
+    assert(css.includes('--vws-span-' + name + ': initial;'));
+    assert(css.includes('@media (min-width: ' + width + 'rem)'));
+    assert(css.includes('grid-column: span var(--vws-span-' + name));
+  }
+  const html = read('preview/index.html');
+  assert.match(html, /<container-row class="vws-layout-row">\s*<container-col class="vws-layout-column"/);
+});
