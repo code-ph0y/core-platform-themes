@@ -12,3 +12,25 @@
 :where([data-vws-theme="default"]) .vws-table thead th { background: var(--vws-surface-muted); color: var(--vws-text-muted); font-weight: 650; }
 :where([data-vws-theme="default"]) .vws-table tbody tr:last-child td { border-bottom: 0; }
 :where([data-vws-theme="default"]) .vws-table tbody tr:hover { background: var(--vws-surface-muted); }
+
+/* A complete table surface that works without an enclosing card. */
+:where([data-vws-theme="default"]) .vws-table-surface {
+  background: var(--vws-surface);
+  border: 1px solid var(--vws-border);
+  border-radius: var(--vws-radius-card);
+  box-shadow: var(--vws-shadow);
+  overflow-x: auto;
+  min-width: 0;
+}
+:where([data-vws-theme="default"]) .vws-table-surface:focus-visible {
+  outline: 2px solid var(--vws-focus);
+  outline-offset: 3px;
+}
+:where([data-vws-theme="default"]) .vws-table th { white-space: nowrap; }
+:where([data-vws-theme="default"]) .vws-table td { overflow-wrap: anywhere; vertical-align: middle; }
+:where([data-vws-theme="default"]) .vws-table-cell-empty { color: var(--vws-text-muted); }
+:where([data-vws-theme="default"]) .vws-table .vws-table-empty {
+  padding: var(--vws-space-lg);
+  text-align: center;
+  color: var(--vws-text-muted);
+}

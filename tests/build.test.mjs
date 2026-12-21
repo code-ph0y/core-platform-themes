@@ -33,3 +33,10 @@ test('release exposes card, dashboard, form and group-list styling hooks', () =>
     assert(css.includes('.' + className), className);
   }
 });
+
+test('release includes table surfaces, empty cells and empty states', () => {
+  const css = read('dist/default/theme.css');
+  for (const selector of ['.vws-table-surface', '.vws-table-cell-empty', '.vws-table-empty']) {
+    assert(css.includes(selector), selector);
+  }
+});
