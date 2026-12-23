@@ -36,7 +36,14 @@ test('release exposes card, dashboard, form and group-list styling hooks', () =>
 
 test('release includes table surfaces, empty cells and empty states', () => {
   const css = read('dist/default/theme.css');
-  for (const selector of ['.vws-table-surface', '.vws-table-cell-empty', '.vws-table-empty']) {
+  for (const selector of ['.vws-table-surface', '.vws-table-cell-empty', '.vws-table-empty', '.vws-table-actions']) {
+    assert(css.includes(selector), selector);
+  }
+});
+
+test('release includes grouped multi-select and unavailable selection hooks', () => {
+  const css = read('dist/default/theme.css');
+  for (const selector of ['.vws-multi-select-toolbar', '.vws-multi-select-grid', '.vws-multi-select-option-selected', '.vws-multi-select-unavailable-item']) {
     assert(css.includes(selector), selector);
   }
 });

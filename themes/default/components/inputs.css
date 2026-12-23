@@ -19,3 +19,80 @@
 :where([data-vws-theme="default"]) .vws-help { font-size: .875rem; color: var(--vws-text-muted); margin: 0; }
 :where([data-vws-theme="default"]) .vws-error { font-size: .875rem; color: var(--vws-danger); margin: 0; }
 :where([data-vws-theme="default"]) .vws-checkbox { accent-color: var(--vws-primary); inline-size: 1.125rem; block-size: 1.125rem; }
+
+/* Grouped multi-select: all presentation belongs to the theme. */
+:where([data-vws-theme="default"]) .vws-multi-select .vws-sr-only { @apply sr-only; }
+:where([data-vws-theme="default"]) .vws-multi-select-options {
+  display: grid;
+  gap: var(--vws-space-md);
+  min-inline-size: 0;
+  margin: 0;
+  padding: var(--vws-space-md);
+  border: 1px solid var(--vws-border);
+  border-radius: var(--vws-radius);
+  background: var(--vws-surface);
+}
+:where([data-vws-theme="default"]) .vws-multi-select-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--vws-space-sm);
+}
+:where([data-vws-theme="default"]) .vws-multi-select-toolbar .vws-input {
+  flex: 1 1 14rem;
+  width: auto;
+  min-width: 0;
+}
+:where([data-vws-theme="default"]) .vws-multi-select-count {
+  font-size: .875rem;
+  white-space: nowrap;
+}
+:where([data-vws-theme="default"]) .vws-multi-select-group {
+  display: grid;
+  gap: var(--vws-space-sm);
+  min-width: 0;
+  border-top: 1px solid var(--vws-border);
+  padding-block-start: var(--vws-space-md);
+}
+:where([data-vws-theme="default"]) .vws-multi-select-group-label {
+  font-size: .875rem;
+  font-weight: 650;
+}
+:where([data-vws-theme="default"]) .vws-multi-select-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: var(--vws-space-sm);
+}
+:where([data-vws-theme="default"]) .vws-multi-select-option {
+  display: flex;
+  align-items: flex-start;
+  min-width: 0;
+  gap: var(--vws-space-sm);
+  padding: var(--vws-space-sm);
+  margin: 0;
+  color: var(--vws-text);
+  background: var(--vws-surface);
+  border: 1px solid var(--vws-border);
+  border-radius: var(--vws-radius);
+  cursor: pointer;
+}
+:where([data-vws-theme="default"]) .vws-multi-select-option:hover,
+:where([data-vws-theme="default"]) .vws-multi-select-option-selected {
+  background: var(--vws-surface-muted);
+}
+:where([data-vws-theme="default"]) .vws-multi-select-option-selected { border-color: var(--vws-primary); }
+:where([data-vws-theme="default"]) .vws-multi-select-option .vws-checkbox { flex: 0 0 auto; margin: .125rem 0 0; }
+:where([data-vws-theme="default"]) .vws-multi-select-option-text { display: grid; gap: .125rem; min-width: 0; overflow-wrap: anywhere; }
+:where([data-vws-theme="default"]) .vws-multi-select-id { font-size: .75rem; font-weight: 400; overflow-wrap: anywhere; }
+:where([data-vws-theme="default"]) .vws-multi-select-options:disabled .vws-multi-select-option,
+:where([data-vws-theme="default"]) .vws-multi-select-option:has(input:disabled) { cursor: not-allowed; opacity: .75; }
+:where([data-vws-theme="default"]) .vws-multi-select-unavailable { display: grid; gap: var(--vws-space-sm); }
+:where([data-vws-theme="default"]) .vws-multi-select-warning { margin: 0; }
+:where([data-vws-theme="default"]) .vws-multi-select-unavailable-list { display: grid; gap: var(--vws-space-xs); padding: 0; margin: 0; list-style: none; }
+:where([data-vws-theme="default"]) .vws-multi-select-unavailable-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--vws-space-sm);
+  flex-wrap: wrap;
+}

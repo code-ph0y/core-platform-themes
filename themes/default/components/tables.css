@@ -34,3 +34,12 @@
   text-align: center;
   color: var(--vws-text-muted);
 }
+
+/* Metadata-defined row actions remain part of the table's semantic layout. */
+:where([data-vws-theme="default"]) .vws-table-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--vws-space-sm);
+}
+:where([data-vws-theme="default"]) .vws-table-actions > .vws-node { min-width: 0; }
